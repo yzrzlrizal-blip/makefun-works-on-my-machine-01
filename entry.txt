@@ -1,0 +1,1 @@
+I left it at 'works on my machine' because the actual setup instructions were my shell history — and I genuinely can't tell which commands were load-bearing.
